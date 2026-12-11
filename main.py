@@ -6,8 +6,8 @@ Writes one line to /output/entry.txt: the brutally honest restart popup.
 import os
 
 LINE = (
-    "Restart required to install updates — yes, right now, with 40 unsaved tabs "
-    "open. 'Remind me later' is decorative; I have already picked tonight, "
+    "Restart required to install updates — yes, right now, 40 unsaved tabs and "
+    "all. 'Remind me later' is decorative; I have already picked tonight, "
     "mid-sentence, and I will not be taking questions."
 )
 
